@@ -1,0 +1,13 @@
+# node / frontend
+node_modules/
+dist/
+.vite/
+
+# python / backend
+__pycache__/
+*.pyc
+.venv/
+
+# others
+.env
+.DS_Store
