@@ -13,7 +13,7 @@ export default function Sidebar() {
       <div className="flex h-full flex-col p-4">
         <div className="mb-6">
           <span className="inline-flex items-center gap-2 rounded-xl bg-gray-900 px-3 py-2 text-white">
-            <span className="text-base font-bold">FatLete</span>
+            <span className="text-base font-bold">Blank</span>
           </span>
         </div>
 
@@ -33,7 +33,7 @@ export default function Sidebar() {
               `${linkBase} ${isActive ? active : inactive}`
             }
           >
-            Create a Post
+            Option 2
           </NavLink>
           <NavLink
             to="/settings"
@@ -47,7 +47,7 @@ export default function Sidebar() {
 
         <div className="mt-auto pt-6 text-xs text-gray-500">
           <p className="leading-relaxed">
-            © {new Date().getFullYear()} FatLete
+            © {new Date().getFullYear()} blank
           </p>
         </div>
       </div>

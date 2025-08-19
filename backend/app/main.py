@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-app = FastAPI(title="FatLete Backend")
+app = FastAPI(title="Blank Backend")
 
 @app.get("/health")
 def health():

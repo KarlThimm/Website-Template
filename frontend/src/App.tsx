@@ -37,7 +37,7 @@ export default function App() {
 
   return (
     <div className="max-w-2xl mx-auto p-6">
-      <h1 className="text-3xl font-bold mb-6">FatLete 🏋️‍♀️</h1>
+      <h1 className="text-3xl font-bold mb-6">Blank</h1>
 
       <Card className="mb-6">
         <CardHeader className="text-xl font-semibold">Add athlete</CardHeader>

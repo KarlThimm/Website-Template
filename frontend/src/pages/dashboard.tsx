@@ -3,7 +3,7 @@ export default function Dashboard() {
     <section>
       <h1 className="text-3xl font-bold tracking-tight">Dashboard</h1>
       <p className="mt-3 text-gray-600">
-        Welcome to FatLete! This is your dashboard page.
+        Welcome to blank! This is your dashboard page.
       </p>
 
       {/* Example content cards */}

@@ -1,4 +1,4 @@
-# FatLete
+# Blank
 
 Dockerized monorepo:
 - Frontend: React + Vite + Tailwind + HeroUI + Apollo
@@ -14,3 +14,5 @@ bash scripts/configure_hasura.sh
 - Frontend: http://localhost:5173
 - Backend: http://localhost:8000/health
 - Hasura Console: http://localhost:8080/console (admin secret in `.env`)
+
+# Replace BLANK with project name
