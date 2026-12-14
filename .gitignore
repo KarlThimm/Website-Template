@@ -8,6 +8,12 @@ __pycache__/
 *.pyc
 .venv/
 
-# others
+# secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# others
 .DS_Store

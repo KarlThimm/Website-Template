@@ -1,8 +1,22 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Load values from the repo's .env file if it exists (never commit .env).
+ENV_FILE="$(cd "$(dirname "$0")/.." && pwd)/.env"
+if [ -f "$ENV_FILE" ]; then
+  set -a
+  # shellcheck disable=SC1090
+  . "$ENV_FILE"
+  set +a
+fi
+
 HASURA_ENDPOINT="${HASURA_ENDPOINT:-http://localhost:8080}"
-HASURA_ADMIN_SECRET="${HASURA_ADMIN_SECRET:-devsecret}"
+HASURA_ADMIN_SECRET="${HASURA_ADMIN_SECRET:-${HASURA_GRAPHQL_ADMIN_SECRET:-}}"
+
+if [ -z "$HASURA_ADMIN_SECRET" ]; then
+  echo "Error: no Hasura admin secret set. Copy .env.example to .env and fill in HASURA_GRAPHQL_ADMIN_SECRET." >&2
+  exit 1
+fi
 
 echo "Tracking table public.athletes…"
 curl -sS -X POST "$HASURA_ENDPOINT/v1/metadata" \
